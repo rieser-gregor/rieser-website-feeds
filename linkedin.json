@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-16T06:32:54Z",
+  "updated": "2026-11-23T06:32:06Z",
   "profile": "https://www.linkedin.com/in/gregorrieser/",
   "posts": [
+    {
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7528004309805010944/",
+      "date": "2026-11-16",
+      "title": "Für die Stelle als Obermonteur (m/w) gibt es jetzt eine eigene Seite mit allen Infos.",
+      "excerpt": "Du übernimmst Projekte von der Planung bis zur Übergabe. Wir arbeiten viel mit Photovoltaik, Smart Home und E-Mobilität.",
+      "text": "Für die Stelle als Obermonteur (m/w) gibt es jetzt eine eigene Seite mit allen Infos.\n\nKurz zusammengefasst: Du übernimmst Projekte von der Planung bis zur Übergabe. Wir arbeiten viel mit Photovoltaik, Smart Home und E-Mobilität. Entscheidungen triffst du direkt mit mir.\n\nEin Firmenauto gehört dazu. Die Befähigungsprüfung finanzieren wir mit.\n\nWir sind ein junger Betrieb und wachsen. Du wächst mit.",
+      "image": "https://raw.githubusercontent.com/rieser-gregor/rieser-website-feeds/main/images/7528004309805010944.jpg"
+    },
     {
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7526778192599252992/",
       "date": "2026-11-12",
@@ -41,14 +49,6 @@
       "excerpt": "Die Decke ist geschlossen, die Spots sind ausgebohrt und aktuell geht’s an die Verdrahtung des Verteilers.",
       "text": "Kleines Projekt-Update von der Baustelle.\n\nDie Decke ist geschlossen, die Spots sind ausgebohrt und aktuell geht’s an die Verdrahtung des Verteilers.\n\nAuch die Dokumentation kommt nicht zu kurz: Eine Verteilerlegende auf der Türinnenseite sorgt für den schnellen Überblick. Genauere Informationen gibt’s im Verteilerplan – wahlweise in Papierform oder digital per QR-Code.",
       "image": "https://raw.githubusercontent.com/rieser-gregor/rieser-website-feeds/main/images/7510311805899128832.jpg"
-    },
-    {
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7505267885494325248/",
-      "date": "2026-09-14",
-      "title": "Letzte Woche eine Wallbox installiert – go-e PRO CORE.",
-      "excerpt": "Im Video zeig ich kurz die Station und wie die App funktioniert. Vielleicht interessant für alle, die gerade über ein E-Auto nachdenken.",
-      "text": "Letzte Woche eine Wallbox installiert – go-e PRO CORE, ein österreichischer Hersteller.\n\nIm Video zeig ich kurz die Station und wie die App funktioniert. Vielleicht interessant für alle, die gerade über ein E-Auto nachdenken.\n\nWer eine Lademöglichkeit zu Hause braucht: einfach melden.",
-      "image": "https://raw.githubusercontent.com/rieser-gregor/rieser-website-feeds/main/images/7505267885494325248.jpg"
     }
   ]
 }
