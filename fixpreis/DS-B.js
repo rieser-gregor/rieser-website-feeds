@@ -38,7 +38,7 @@ try{
   var BILD={innen:'<path d="M4 136h112"/><rect x="14" y="30" width="92" height="54" rx="2"/><path d="M60 84v10M20 136V108h80v28"/>',
     fenster:'<path d="M6 136V8h108v128M0 112h120"/><rect x="42" y="30" width="36" height="64" rx="2"/><path d="M60 8v22"/>',
     aussen:'<path d="M4 136h112"/><rect x="38" y="10" width="44" height="126" rx="3"/><rect x="44" y="18" width="32" height="56" rx="1"/>'};
-  var INFO={innen:['Empfang, Verkaufsraum, Wartezone','Für Innenräume, Dauerbetrieb'],fenster:['Schaufenster, Glasfront','Hängend oder auf Standfuß, Bild zur Straße'],aussen:['Eingang, Parkplatz, Straße','Stele mit Fundament, Heizung und Lüftung eingebaut']};
+  var INFO={innen:['Empfang, Verkaufsraum, Wartezone','Für Innenräume, Dauerbetrieb'],fenster:['Schaufenster, Glasfront','Hängend oder auf Standfuß, Bild zur Straße'],aussen:['Eingang, Parkplatz, Straße','Stele für draußen, staubdicht und strahlwassergeschützt']};
   var keys=['innen','fenster','aussen'];
   $('#dsb-drei').innerHTML=keys.map(function(k){var o=D.orte[k];wahl[k]=o.groessen_zoll[0];
     return '<div class="fp-karte sp" data-o="'+k+'"><div class="bild"><svg viewBox="0 0 120 140" class="fp-skizze">'+BILD[k]+'</svg></div><h3>'+o.name+'</h3><p class="wo">'+INFO[k][0]+'</p>'
