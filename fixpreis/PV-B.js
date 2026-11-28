@@ -47,7 +47,7 @@ try{
   F.seg($('#b-seg'),function(v){sp=+v;calc();});F.seg($('#b-preset'),function(v){r.value=v;calc(true);});
   r.addEventListener('input',function(){calc(false);});$('#b-not').addEventListener('change',function(){calc(true)});
   function nf(x,d){return x.toLocaleString('de-DE',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});}
-  function kwpPreis(k){var st=P.preis_je_kwp,e=null;for(var i=0;i<st.length;i++){if(k<=st[i].bis_kwp){e=F.p(st[i]);break;}}var gr=F.p(P,'grundpreis');return e==null||gr==null?null:gr+k*e;}
+  function kwpPreis(k){/* durchgehende Staffel: jede Stufe mit eigenem Satz, Preis steigt immer */var st=P.preis_je_kwp,u=0,s=0;for(var i=0;i<st.length&&k>u;i++){var e=F.p(st[i]);if(e==null)return null;s+=(Math.min(k,st[i].bis_kwp)-u)*e;u=st[i].bis_kwp;}var gr=F.p(P,'grundpreis');return gr==null?null:gr+s;}
   function calc(keepPreset){
     F.pct(r);var n=Math.round(+r.value*1000/P.modul_wp),k=Math.round(n*P.modul_wp/100)/10;slots.forEach(function(s,i){s.classList.toggle('aus',i>=n)});
     if(keepPreset===false)F.$$('#b-preset button').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.v===k)});

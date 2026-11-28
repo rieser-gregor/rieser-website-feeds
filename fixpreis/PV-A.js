@@ -52,8 +52,7 @@ try{
   $('#pv-seg').innerHTML=spOpts.map(function(k,i){return '<button type="button" data-v="'+k+'" aria-pressed="'+(i==0)+'">'+(k?k+' kWh':'Ohne')+'</button>'}).join('');
   F.seg($('#pv-seg'),function(v){sp=+v;calc();});
   $('#pv-not').addEventListener('change',calc);r.addEventListener('input',calc);
-  function kwpPreis(k){var st=P.preis_je_kwp,e=null;for(var i=0;i<st.length;i++){if(k<=st[i].bis_kwp){e=F.p(st[i]);break;}}
-    var gr=F.p(P,'grundpreis','_demo_grund');return (e==null||gr==null)?null:gr+k*e;}
+  function kwpPreis(k){/* durchgehende Staffel: jede Stufe mit eigenem Satz, Preis steigt immer */var st=P.preis_je_kwp,u=0,s=0;for(var i=0;i<st.length&&k>u;i++){var e=F.p(st[i]);if(e==null)return null;s+=(Math.min(k,st[i].bis_kwp)-u)*e;u=st[i].bis_kwp;}var gr=F.p(P,'grundpreis');return gr==null?null:gr+s;}
   function nf(x,d){return x.toLocaleString('de-DE',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});}
   function calc(){
     F.pct(r);var n=Math.round(+r.value*1000/P.modul_wp),k=Math.round(n*P.modul_wp/100)/10;
